@@ -1,0 +1,113 @@
+{
+  "app": {
+    //    "signingConfigs": [
+    //      {
+    //        "name": "default",
+    //        "type": "HarmonyOS",
+    //        "material": {
+    //          "certpath": "C:\\Users\\Szy\\.ohos\\config\\default_AnyImagingReader_jUNBZO7ngSNErmVsVtTOlZ8HnsdCndb6oHHtR-2XUN8=.cer",
+    //          "storePassword": "0000001B5ED8BDAF76965075E3841905489951B2C2BDD7B06067DE51DD4AD84AD486AE36004ECED647F1AD",
+    //          "keyAlias": "debugKey",
+    //          "keyPassword": "0000001BBB98107A6DF147A77E38F0DFDDA9FD6B6D89A66093485D9B0B20A3395C1758C3FF843B1B36A1AF",
+    //          "profile": "C:\\Users\\Szy\\.ohos\\config\\default_AnyImagingReader_jUNBZO7ngSNErmVsVtTOlZ8HnsdCndb6oHHtR-2XUN8=.p7b",
+    //          "signAlg": "SHA256withECDSA",
+    //          "storeFile": "C:\\Users\\Szy\\.ohos\\config\\default_AnyImagingReader_jUNBZO7ngSNErmVsVtTOlZ8HnsdCndb6oHHtR-2XUN8=.p12"
+    //        }
+    //      }
+    //    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "release",
+        "compatibleSdkVersion": "5.0.1(13)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/Users/HP/Desktop/证书/.p12",
+          "storePassword": "0000001A12243D0432DEF0B1218BF497B3FD94B4D7B19DE4ED99AC3A4FEAD2710B9F3F2DD33C6D7F7080",
+          "keyAlias": "dfs1",
+          "keyPassword": "0000001A045335ED9CC9DBBBACE4D425054A74085F88C8B85D799B02C2FE7B277BE66F01F2DFFFA44E60",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/Users/HP/Desktop/证书/Profile调试Debug.p7b",
+          "certpath": "C:/Users/HP/Desktop/证书/调试证书.cer"
+        }
+      },
+      {
+        "name": "release",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/Users/HP/Desktop/证书/.p12",
+          "storePassword": "0000001A915A1C5559AB9F954603B751D39A1758AEC323A3A2E9265125E016DBB4AC72D9E13DB9388CD0",
+          "keyAlias": "dfs1",
+          "keyPassword": "0000001ABA208038F39E3F9B67559EA8DA3D900889E4C1C6B8761906446A0EE6B8E33D4B4E3E77FFFD81",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/Users/HP/Desktop/证书/Profile发布Release (1).p7b",
+          "certpath": "C:/Users/HP/Desktop/证书/发布证书.cer"
+        }
+      }
+    ]
+    //    "signingConfigs": [
+    //      {
+    //        "name": "default",
+    //        "type": "HarmonyOS",
+    //        "material": {
+    //          "certpath": "C:\\Users\\ZZH\\.ohos\\config\\default_AnyImagingReader_aeZ3aCaUbYO4zwUAlfs32KvFFQ1K_XuQlbdlYMIHqPM=.cer",
+    //          "keyAlias": "debugKey",
+    //          "keyPassword": "0000001B37569EDC288B06471F94D665A4E829BD021EB9F5E086E715B3717E2CE0FD52529F0F10F7D38AA5",
+    //          "profile": "C:\\Users\\ZZH\\.ohos\\config\\default_AnyImagingReader_aeZ3aCaUbYO4zwUAlfs32KvFFQ1K_XuQlbdlYMIHqPM=.p7b",
+    //          "signAlg": "SHA256withECDSA",
+    //          "storeFile": "C:\\Users\\ZZH\\.ohos\\config\\default_AnyImagingReader_aeZ3aCaUbYO4zwUAlfs32KvFFQ1K_XuQlbdlYMIHqPM=.p12",
+    //          "storePassword": "0000001BF0E28FAB5AAC7AE2B5CFBF443C955038986A1D149DBD9AFB6A1132C22695D27FA92F5D713AD40B"
+    //        }
+    //      }
+    //    ]
+    //    "signingConfigs": [
+    //      {
+    //        "name": "default",
+    //        "type": "HarmonyOS",
+    //        "material": {
+    //          "certpath": "C:\\Users\\lenovo\\.ohos\\config\\default_AnyImagingReader_v3mNkrZTxiAH0ezX2eIukiIq9b7KEgL4LdPerY_ionM=.cer",
+    //          "storePassword": "0000001A099F5B152BEFC66B908C8190F23DDF4BBD29121D090ABC3509C98BD25A53489F2E8CF37799B7",
+    //          "keyAlias": "debugKey",
+    //          "keyPassword": "0000001ADDFCC4FCA4E36852AB267DAE17938F6A6FAE043171C12AA1B8EE0C2C79C333E6E92648B5F7FF",
+    //          "profile": "C:\\Users\\lenovo\\.ohos\\config\\default_AnyImagingReader_v3mNkrZTxiAH0ezX2eIukiIq9b7KEgL4LdPerY_ionM=.p7b",
+    //          "signAlg": "SHA256withECDSA",
+    //          "storeFile": "C:\\Users\\lenovo\\.ohos\\config\\default_AnyImagingReader_v3mNkrZTxiAH0ezX2eIukiIq9b7KEgL4LdPerY_ionM=.p12"
+    //        }
+    //      }
+    //    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

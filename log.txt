@@ -1,0 +1,66 @@
+17:49:24:180 log task queue not empty
+17:49:24:181 log task size: 1
+17:49:24:182 log before pop task size: 1
+17:49:24:182 log after task size: 0
+17:49:24:193 log task queue not empty
+17:49:24:194 log task size: 1
+17:49:24:194 log before pop task size: 1
+17:49:24:195 log after task size: 0
+17:49:24:214 log task queue not empty
+17:49:24:214 log task size: 1
+17:49:24:215 log before pop task size: 1
+17:49:24:215 log after task size: 0
+17:49:24:233 log task queue not empty
+17:49:24:233 log task size: 1
+17:49:24:234 log before pop task size: 1
+17:49:24:234 log after task size: 0
+17:49:24:668 log timer task size: 1
+17:49:24:683 log timer task size: 1
+17:49:24:699 log timer task size: 1
+17:49:24:730 log timer task size: 1
+17:49:24:745 log timer task size: 1
+17:49:58:241 log task queue not empty
+17:49:58:241 log task size: 1
+17:49:58:241 log before pop task size: 1
+17:49:58:242 log after task size: 0
+17:49:58:744 log timer task size: 1
+17:49:59:483 log task queue not empty
+17:49:59:484 log task size: 1
+17:49:59:484 log before pop task size: 1
+17:49:59:485 log after task size: 0
+17:49:59:994 log timer task size: 1
+17:50:09:799 log task queue not empty
+17:50:09:799 log task size: 1
+17:50:09:800 log before pop task size: 1
+17:50:09:800 log after task size: 0
+17:50:10:304 log timer task size: 1
+17:50:10:976 log task queue not empty
+17:50:10:977 log task size: 1
+17:50:10:978 log before pop task size: 1
+17:50:10:978 log after task size: 0
+17:50:11:489 log timer task size: 1
+17:50:15:722 log task queue not empty
+17:50:15:723 log task size: 1
+17:50:15:723 log before pop task size: 1
+17:50:15:724 log after task size: 0
+17:50:16:229 log timer task size: 1
+17:50:17:730 log task queue not empty
+17:50:17:730 log task size: 1
+17:50:17:731 log before pop task size: 1
+17:50:17:731 log after task size: 0
+17:50:18:256 log timer task size: 1
+17:50:33:805 log task queue not empty
+17:50:33:806 log task size: 1
+17:50:33:806 log before pop task size: 1
+17:50:33:807 log after task size: 0
+17:50:34:321 log timer task size: 1
+17:50:40:239 log task queue not empty
+17:50:40:239 log task size: 1
+17:50:40:240 log before pop task size: 1
+17:50:40:240 log after task size: 0
+17:50:40:751 log timer task size: 1
+17:50:49:247 log task queue not empty
+17:50:49:247 log task size: 1
+17:50:49:248 log before pop task size: 1
+17:50:49:248 log after task size: 0
+17:50:49:763 log timer task size: 1

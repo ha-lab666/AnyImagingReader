@@ -1,0 +1,184 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Dicom Reader"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "泛影阅片"
+    },
+    {
+      "name": "reason",
+      "value": "media_access"
+    },
+    {
+      "name": "tv_patientName",
+      "value": "Patient Name"
+    },
+    {
+      "name": "showdcmability_description",
+      "value": "Show DCM Ability"
+    },
+    {
+      "name": "showdcmability_HelloWorld",
+      "value": "DICOM Viewer"
+    },
+    {
+      "name": "entry_ShowDCMAbility",
+      "value": "entry_ShowDCMAbility"
+    },
+    {
+      "name": "mainability_OpenSingleDicom",
+      "value": "打开单张图像"
+    },
+    {
+      "name": "mainability_OpenSerialDicom",
+      "value": "打开图像序列"
+    },
+    {
+      "name": "preview_OpenDicom",
+      "value": "打开图像"
+    },
+    {
+      "name": "mainability_ShowLabel",
+      "value": "显示标签"
+    },
+    {
+      "name": "mainability_ToolBox",
+      "value": "显示工具栏"
+    },
+    {
+      "name": "mainability_Thumbnail",
+      "value": "显示缩略"
+    },
+
+
+
+
+
+
+
+    {
+      "name": "get_image",
+      "value": "Get image"
+    },
+    {
+      "name": "get_image_info",
+      "value": "Get image info"
+    },
+    {
+      "name": "get_pixel_map",
+      "value": "Get pixel map"
+    },
+    {
+      "name": "save_image",
+      "value": "Save image"
+    },
+    {
+      "name": "get_image_from_component",
+      "value": "Get image from component"
+    },
+    {
+      "name": "title_get_image_from_component",
+      "value": "Get image from component"
+    },
+    {
+      "name": "confirm",
+      "value": "confirm"
+    },
+    {
+      "name": "get_image_from_photo_picker",
+      "value": "Get image from photo picker"
+    },
+    {
+      "name": "get_image_from_camera_picker",
+      "value": "Get image from camera picker"
+    },
+    {
+      "name": "get_image_from_document_picker",
+      "value": "Get image from document picker"
+    },
+    {
+      "name": "save_image_in_sandbox",
+      "value": "Save image in sandbox"
+    },
+    {
+      "name": "document_alert",
+      "value": "No image is choosen, please choose again!"
+    },
+    {
+      "name": "no_image_alert",
+      "value": "Please get a image first!"
+    },
+    {
+      "name": "no_image_info_alert",
+      "value": "Please get image info first!"
+    },
+    {
+      "name": "no_pixel_map_alert",
+      "value": "Please get pixel map first!"
+    },
+    {
+      "name": "get_image_info_success",
+      "value": "Get image info successful, read it in log!"
+    },
+    {
+      "name": "get_pixel_map_success",
+      "value": "Get pixel map successful!"
+    },
+    {
+      "name": "save_in_sandbox_success",
+      "value": "Image has saved in sandbox!"
+    },
+    {
+      "name": "save_in_gallery_success",
+      "value": "Image has saved in gallery!"
+    }
+  ,
+    {
+      "name": "paint",
+      "value": "样式"
+    },
+    {
+      "name": "brash",
+      "value": "笔刷"
+    },
+    {
+      "name": "ballpoint",
+      "value": "圆珠笔"
+    },
+    {
+      "name": "color",
+      "value": "颜色"
+    },
+    {
+      "name": "opacity",
+      "value": "不透明度"
+    },
+    {
+      "name": "thicknesses",
+      "value": "粗细"
+    },
+    {
+      "name": "rubber",
+      "value": "橡皮擦"
+    },
+    {
+      "name": "redo",
+      "value": "撤回"
+    },
+    {
+      "name": "undo",
+      "value": "重做"
+    },
+    {
+      "name": "clear",
+      "value": "清空"
+    }
+  ]
+}

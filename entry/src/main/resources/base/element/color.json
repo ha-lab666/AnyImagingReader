@@ -1,0 +1,101 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "colorPrimary",
+      "value": "#E6000000"
+    },
+    {
+      "name": "colorSecondary",
+      "value": "#99000000"
+    },
+    {
+      "name": "black",
+      "value": "#000000"
+    },
+    {
+      "name": "colorAppbarBg",
+      "value": "#ffffff"
+    },
+    {
+      "name": "colorAppbarSubBg",
+      "value": "#ffffff"
+    },
+    {
+      "name": "textColorPrimary",
+      "value": "#E6000000"
+    },
+    {
+      "name": "textColorSecondary",
+      "value": "#99000000"
+    },
+    {
+      "name": "colorCardViewBg",
+      "value": "#ffffff"
+    },
+    {
+      "name": "white",
+      "value": "#ffffff"
+    },
+    {
+      "name": "colorAppBackground",
+      "value": "#f1f3f5"
+    },
+    {
+      "name": "colorSearchBarBackground",
+      "value": "#0C000000"
+    },
+    {
+      "name": "colorListDivider",
+      "value": "#33000000"
+    },
+    {
+      "name": "Light_Piccolo_Piccolo",
+      "value": "#4E46B4"
+    },
+    {
+      "name": "preview_bg",
+      "value": "#F3F5F6"
+    },
+    {
+      "name": "Light_Hit_Hit",
+      "value": "#40A69F"
+    },
+    {
+      "name": "action_bg",
+      "value": "#6E7191"
+    },
+    {
+      "name": "background_ability_preview",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "background_button",
+      "value": "#007AFF"
+    },
+
+    {
+      "name": "theme_color",
+      "value": "#0A59F7"
+    },
+    {
+      "name": "paint_color",
+      "value": "#D8D8D8"
+    },
+    {
+      "name": "linear_start",
+      "value": "#000A59F7"
+    },
+    {
+      "name": "linear_end",
+      "value": "#F70A59F7"
+    },
+    {
+      "name": "number_color",
+      "value": "#0D000000"
+    }
+  ]
+}
